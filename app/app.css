@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap");
+
+@theme {
+  --color-on-tertiary-container: #fffbff;
+  --color-on-primary: #ffffff;
+  --color-surface-tint: #494bd6;
+  --color-on-secondary-fixed-variant: #005048;
+  --color-on-tertiary-fixed: #301400;
+  --color-on-error-container: #93000a;
+  --color-tertiary: #904900;
+  --color-inverse-primary: #c0c1ff;
+  --color-primary-container: #6063ee;
+  --color-secondary: #006b5f;
+  --color-secondary-fixed: #71f8e4;
+  --color-primary: #4648d4;
+  --color-on-tertiary: #ffffff;
+  --color-background: #fcf8ff;
+  --color-primary-fixed: #e1e0ff;
+  --color-on-surface: #1b1b23;
+  --color-on-secondary-fixed: #00201c;
+  --color-surface-container-high: #e9e6f3;
+  --color-on-background: #1b1b23;
+  --color-inverse-surface: #303038;
+  --color-surface: #fcf8ff;
+  --color-surface-variant: #e4e1ed;
+  --color-surface-bright: #fcf8ff;
+  --color-outline-variant: #c7c4d7;
+  --color-surface-dim: #dbd8e4;
+  --color-secondary-fixed-dim: #4fdbc8;
+  --color-on-surface-variant: #464554;
+  --color-surface-container-highest: #e4e1ed;
+  --color-surface-container-low: #f5f2fe;
+  --color-inverse-on-surface: #f2effb;
+  --color-error: #ba1a1a;
+  --color-on-primary-fixed: #07006c;
+  --color-error-container: #ffdad6;
+  --color-primary-fixed-dim: #c0c1ff;
+  --color-secondary-container: #6df5e1;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #767586;
+  --color-on-primary-fixed-variant: #2f2ebe;
+  --color-tertiary-fixed: #ffdcc5;
+  --color-on-tertiary-fixed-variant: #703700;
+  --color-on-secondary: #ffffff;
+  --color-tertiary-container: #b55d00;
+  --color-tertiary-fixed-dim: #ffb783;
+  --color-on-secondary-container: #006f64;
+  --color-on-error: #ffffff;
+  --color-surface-container: #efecf8;
+  --color-on-primary-container: #fffbff;
+
+  --font-headline-lg: "Newsreader", serif;
+  --font-headline-md: "Newsreader", serif;
+  --font-display-lg: "Newsreader", serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-label-sm: "Inter", sans-serif;
+
+  --text-headline-lg: 32px / 1.2;
+  --text-headline-md: 24px / 1.3;
+  --text-display-lg: 48px / 1.1;
+  --text-body-md: 16px / 1.5;
+  --text-body-lg: 18px / 1.6;
+  --text-label-sm: 14px / 1;
+
+  --spacing-gutter: 24px;
+  --spacing-container-max: 1280px;
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-base: 4px;
+  --spacing-md: 24px;
+  --spacing-lg: 48px;
+  --spacing-xl: 80px;
+
+  --radius-xs: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  display: inline-block;
+  line-height: 1;
+}
+
+.material-symbols-outlined.filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 10px;
+}

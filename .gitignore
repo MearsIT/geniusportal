@@ -1,0 +1,8 @@
+node_modules
+build
+.dev.vars
+.wrangler
+.react-router
+*.tsbuildinfo
+app/**/*.js
+!app/**/*.{ts,tsx,css,json}

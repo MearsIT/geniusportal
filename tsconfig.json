@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["./app/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".react-router/types/**/*"],
+  "exclude": ["node_modules", "build", ".react-router"],
+  "references": [
+    { "path": "./tsconfig.cloudflare.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
